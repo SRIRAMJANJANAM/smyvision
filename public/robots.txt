@@ -1,6 +1,5 @@
+
 User-agent: *
 Allow: /
 
 Sitemap: https://www.smyvisiontechnologies.com/sitemap.xml
-
-Host: https://www.smyvisiontechnologies.com
